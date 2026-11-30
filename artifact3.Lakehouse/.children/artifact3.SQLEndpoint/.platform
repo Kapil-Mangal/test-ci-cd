@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SQLEndpoint",
+    "displayName": "artifact3"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8c8c98d1-b9c3-b6bf-4192-346ebf578483"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/share/definition/share/1.0.0/schema.json",
+  "assets": [
+    {
+      "item": {
+        "referenceType": "ById",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "itemId": "6c9c8710-8a7b-8ea7-48fc-b4aa94386318"
+      },
+      "shareAs": "MirroredOneLake"
+    }
+  ],
+  "recipients": [
+    {
+      "userPrincipalName": "adminuser01@dailybackup101626.onmicrosoft.com",
+      "tenantId": "ddfa5532-c000-443c-97e7-3d5578f0978f",
+      "type": "User"
+    }
+  ],
+  "sharePolicies": [
+    {
+      "type": "ShareExpiration",
+      "properties": {
+        "expirationDateTime": "2026-12-31T18:29:59Z"
+      }
+    }
+  ]
+}
