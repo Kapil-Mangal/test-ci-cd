@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/shareSubscription/definition/shareSubscription/1.0.0/schema.json",
+  "properties": {
+    "invitationLink": "https://onebox-redirect.analysis.windows-int.net/iqshare/accept?providerTenantId=279382f8-c6a4-48a2-a21a-1f016821e91b&workspaceId=e36c070a-6510-43dc-90c2-1c77546ac5f4&shareId=4ed02a3e-95ab-42cd-b13a-4805f94c2d29",
+    "acceptedBy": {
+      "tenantId": "279382f8-c6a4-48a2-a21a-1f016821e91b",
+      "principalType": 0,
+      "objectId": "95738885-e456-49ad-ba4e-07bd3f0aec1b",
+      "userPrincipalName": "Admin2CBA@FabricOneLakePPE12.ccsctp.net"
+    },
+    "assetConnections": [
+      {
+        "producerItemId": "3aa3c1cf-527e-4d15-a8bd-42e5452208b2",
+        "connectionId": null
+      }
+    ]
+  }
+}

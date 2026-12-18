@@ -1,0 +1,13 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.1.0/schema.json",
+  "metadata": {
+    "type": "ShareSubscription",
+    "displayName": "ConsumerIQ1",
+    "description": "Consumer IQ1 description",
+    "sensitivityLabelId": "00000000-0000-0000-0000-000000000000"
+  },
+  "config": {
+    "version": "2.1",
+    "logicalId": "dd9252f3-32f2-a6b1-41a2-4913743495d3"
+  }
+}
